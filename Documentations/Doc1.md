@@ -14,3 +14,9 @@
 
 Flow:
 1. Ask folder name  →  2. Init that folder  →  3. Keep taking commands
+
+Usage of File Package is necessary for this project:
+1. File -> Point to a folder/file location
+2. FileWriter -> Write into a file
+3. BufferedReader -> Read a file line by line
+4. FileReader -> Open a file for reading
